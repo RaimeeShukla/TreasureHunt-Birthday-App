@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Aakarsh17</string>
+    <string name="title_text_2">Can you solve all the puzzles, find all the places and find the treasure?</string>
+    <string name="hint1">Where is my makeup??</string>
+    <string name="hint2">Where is mummy\'s makeup??</string>
+    <string name="hint3">Hmmm...the dog is definitely hiding something</string>
+    <string name="hint4">Bruhh I forgot where my sunscreen is...</string>
+    <string name="hint5">Is that 100Rs in the brown jacket!!!</string>
+    <string name="hint6">Ok fineee...take your treasure from my fabric stash</string>
+
+    <string name="hintbtn1">I keep it with my clothes.Open my drawer you will see it on the right only</string>
+    <string name="hintbtn2">Check that chota drawers below the main bedroom mirror</string>
+    <string name="hintbtn3">Bruh I was talking about the dog in the living room. Very soft dog it is</string>
+    <string name="hintbtn4">Ayy did you not see me taking it out of my drawer below my mirror</string>
+    <string name="hintbtn5">I do not like flexing but its velvet. Very comfy</string>
+    <string name="hintbtn6">Its in first section only.Just move the undergarments blocking it</string>
+
+    <string name="ans1">ZXCYUP</string>
+    <string name="ans2">FGHUML</string>
+    <string name="ans3">QBY123</string>
+    <string name="ans4">QAZPLM</string>
+    <string name="ans5">426785</string>
+    <string name="ans6">987654</string>
+
+    <string name="cheat">Wrong. Write exactly what is given</string>
+
+</resources>
